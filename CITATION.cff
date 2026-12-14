@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use SmartMic, please cite it as below."
+type: software
+title: "SmartMic"
+abstract: >-
+  Python library for smart microscopy on ZEISS microscopes through the ZEN API:
+  checked microscope commands, documentation for AI coding agents, and editing
+  of ZEN experiment files for settings the API does not expose.
+authors:
+  - given-names: Michael
+    family-names: Stebler
+    affiliation: "ScopeM, ETH Zurich"
+    orcid: "https://orcid.org/0009-0009-3552-5185"
+license: MIT
+repository-code: "https://github.com/Mike587/SmartMic"
+keywords:
+  - smart microscopy
+  - ZEISS ZEN API
+  - automated microscopy
+  - adaptive imaging
+  - Celldiscoverer 7
+  - AI coding agents
+version: "0.1.0"
