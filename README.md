@@ -332,12 +332,16 @@ keeps its original "Based on" header with the ZEISS author, copyright and
 permission notice. Those notices stand alongside the MIT license; keep them in
 any derivative.
 
-- **`MS_zenapi_helpers.py`, `MS_logging.py`**: derived from
-  [`zen_api_utils`](https://github.com/zeiss-microscopy/OAD/tree/master/ZEN-API/zen_api_utils),
-  MIT License, © 2026 Sebastian Rhode (notice below).
+- **`MS_zenapi_helpers.py`, `MS_logging.py`, `MS_zenapi_objectivechanger.py`**:
+  derived from
+  [`zen_api_utils`](https://github.com/zeiss-microscopy/OAD/tree/master/ZEN-API/zen_api_utils)
+  ([documentation](https://zeiss-microscopy.github.io/OAD/zen_api_utils/)),
+  MIT License, © 2026 Sebastian Rhode (notice below). The objective changer's
+  position-lookup helpers come from `zen_api_utils/objective.py`.
 - **`MS_zenapi_focus.py`, `MS_zenapi_experiment_methods.py`,
   `MS_zenapi_stage_LM.py`, `MS_zenapi_swaf.py`,
-  `MS_zenapi_objectivechanger.py`**: derived from the ZEN-API
+  `MS_zenapi_objectivechanger.py`** (the last also from `zen_api_utils`, above):
+  derived from the ZEN-API
   [`python_examples`](https://github.com/zeiss-microscopy/OAD/tree/master/ZEN-API/python_examples).
   Copyright (c) 2025 Carl Zeiss AG. Permission is granted to use, modify and
   distribute this code, as long as this copyright notice remains part of the
