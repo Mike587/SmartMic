@@ -106,12 +106,11 @@ this repository.
 
 | Application | Pipeline | Setup | Imaging | Imaged |
 |---|---|---|---|---|
-| Spheroid scan (flat-bottom 96-well plates) | 5× widefield overview → 20× fast z-stack, bounding-box fit → 20× confocal z-stack of the box only | 6 h | 48 h | 200+ spheroids |
-| Single-cell Airyscan (ibidi 8-well slides) | 5× widefield overview, pick nuclei → recentre at 40× → short confocal stack, find mid-plane → one Airyscan plane per cell | 2 h | 30 h | 2000+ cells |
-| U-bottom spheroid scan (96-well U-bottom plates) | focus from a 2.5× brightfield z-sweep → find spheroid → 10× fast LSM stack, box fit → 10× LSM of the box | 5 h | 42 h | 170+ spheroids |
+| Spheroid scan (flat-bottom 96-well plates) | 5× widefield overview → 20× fast z-stack, bounding-box fit → 20× confocal z-stack of the box only | ~8 h active (46 h elapsed) | 26 h (3 runs, 2 plates) | 69 spheroids in 87 wells |
 
-"Setup" is the time from idea to a running pipeline. None of these unattended
-runs crashed.
+"Setup" is the hands-on work from the first line of project code to the first
+complete run of the pipeline, with the elapsed calendar time in brackets. The
+three unattended runs finished without an error, crash or skipped position.
 
 ## Status and limitations
 
